@@ -143,15 +143,3 @@ Wireframe sử dụng ba màu đen – trắng – xám, tập trung vào thông
 | Nút Đặt đơn | Hiển thị tổng tiền 123.000đ để khách biết số tiền cần trả trước khi xác nhận. |
 
 **Lưu ý:** Nút Đặt đơn được đặt ở cuối màn hình, có kích thước đủ lớn để khách dễ nhìn và thao tác (tối thiểu 48 × 48 dp).
-
----
-
-## 4. Tổng kết
-
-Tính năng **Đặt lại đơn cũ** giúp khách hàng tiết kiệm thời gian khi muốn mua lại những món đã đặt trước đó.
-
-Trong thiết kế này, hệ thống cần kiểm tra tình trạng món ăn trước khi đưa vào giỏ. Nếu món hết hàng thì tự động loại bỏ và thông báo cho khách. Nếu món thay đổi giá thì phải hiển thị cả giá cũ và giá mới để khách dễ so sánh.
-
-Đặc biệt, hệ thống cần tính toán chính xác và hiển thị rõ tổng tiền trước khi khách xác nhận đặt hàng.
-
-**Tổng thanh toán cuối cùng: 123.000đ.**
